@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ブログ詳細</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="/blogs">ブログ一覧</a>
+            <a href="/blogs/new">新規作成</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>ブログ詳細</h1>
+
+        <p><strong>ID:</strong> <span th:text="${blog.id}"></span></p>
+        <p><strong>タイトル:</strong> <span th:text="${blog.title}"></span></p>
+
+        <p><strong>本文:</strong></p>
+        <p th:text="${blog.body}"></p>
+
+        <p><strong>作成日:</strong> <span th:text="${blog.createdAt}"></span></p>
+
+        <a href="/blogs">← 一覧に戻る</a>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ブログ作成</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="/blogs">ブログ一覧</a>
+            <a href="/blogs/new">新規作成</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>新規ブログ作成</h1>
+
+        <form action="/blogs/create" method="post">
+            <p>
+                タイトル：<br>
+                <input type="text" name="title">
+            </p>
+
+            <p>
+                本文：<br>
+                <textarea name="body" rows="10"></textarea>
+            </p>
+
+            <input type="submit" value="作成">
+        </form>
+
+        <a href="/blogs">← 一覧に戻る</a>
+    </div>
+
+</body>
+
+</html>
